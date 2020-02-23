@@ -1,4 +1,4 @@
-Apng 이미지를 넣으려는 이미지뷰에 setApngDrawable() 함수를 호출하고 함수 인자로 감정 값(integer)을 넣어줍니다.
+Apng 이미지를 넣으려는 이미지뷰에 setEmotionApngDrawable() 함수를 호출하고 함수 인자로 감정 값(integer)을 넣어줍니다.
 
 ![image](https://user-images.githubusercontent.com/41214420/75111724-68aa1100-5680-11ea-9a6b-86e9d75a0a8a.png)
 
