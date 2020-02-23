@@ -17,6 +17,5 @@ Apng 이미지를 넣으려는 이미지뷰에 setEmotionApngDrawable() 함수�
 피곤: tired - 6
 슬픔 : sadness - 7
 
-
-
+<br><br><br>
 그럼 마무리까지 화이팅!!
