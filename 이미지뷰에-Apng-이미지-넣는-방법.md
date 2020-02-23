@@ -2,7 +2,7 @@ Apng 이미지를 넣으려는 이미지뷰에 setEmotionApngDrawable() 함수�
 
 ![image](https://user-images.githubusercontent.com/41214420/75111724-68aa1100-5680-11ea-9a6b-86e9d75a0a8a.png)
 
-해당함수는 아래처럼 코틀린 익스텐션을 통해 만들었습니다.
+해당함수는 아래처럼 이미지뷰의 확장함수로 만들었습니다.
 
 ![image](https://user-images.githubusercontent.com/41214420/75111741-92633800-5680-11ea-9840-8479ea85774a.png)
 
